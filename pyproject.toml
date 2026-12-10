@@ -3,7 +3,7 @@ name = "tienda-python"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "Blanca Rojas",email = "blanchereds@gmail.com"}
+    {name = "Blanca Rojas"}
 ]
 requires-python = ">=3.12"
 dependencies = [
